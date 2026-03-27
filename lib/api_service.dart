@@ -6,7 +6,7 @@ import 'post_model.dart';
 import 'spending_model.dart';
 
 class ApiService {
-  static const String BASE_URL = 'https://b494-14-243-201-71.ngrok-free.app';
+  static const String BASE_URL = 'https://climbing-grouper-mildly.ngrok-free.app';
   static Future<List<PostModel>> fetchData() async {
     try {
       final url = Uri.parse(
@@ -14,7 +14,7 @@ class ApiService {
       );
       debugPrint('URL: $url');
 
-      final response = await http.get(url);
+      final response = await http.get(url,);
 
       debugPrint('statusCode: ${response.statusCode}');
       debugPrint('response body: ${response.body}');
